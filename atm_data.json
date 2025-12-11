@@ -1,0 +1,191 @@
+{
+  "customers": [
+    {
+      "customerId": "1234567890",
+      "pin": "1234",
+      "name": "John Doe",
+      "accounts": [
+        {
+          "accountId": "1234567890-CHK",
+          "pin": "1234",
+          "accountHolder": "John Doe",
+          "customerId": "1234567890",
+          "type": 0,
+          "balance": 1500.00,
+          "transactionHistory": [],
+          "withdrawalLimit": 1000,
+          "dailyWithdrawn": 0,
+          "lastWithdrawalDate": "0001-01-01T00:00:00"
+        },
+        {
+          "accountId": "1234567890-SAV",
+          "pin": "1234",
+          "accountHolder": "John Doe",
+          "customerId": "1234567890",
+          "type": 1,
+          "balance": 3200.00,
+          "transactionHistory": [],
+          "withdrawalLimit": 500,
+          "dailyWithdrawn": 0,
+          "lastWithdrawalDate": "0001-01-01T00:00:00"
+        }
+      ]
+    },
+    {
+      "customerId": "0987654321",
+      "pin": "5678",
+      "name": "Jane Smith",
+      "accounts": [
+        {
+          "accountId": "0987654321-CHK",
+          "pin": "5678",
+          "accountHolder": "Jane Smith",
+          "customerId": "0987654321",
+          "type": 0,
+          "balance": 2750.50,
+          "transactionHistory": [],
+          "withdrawalLimit": 1000,
+          "dailyWithdrawn": 0,
+          "lastWithdrawalDate": "0001-01-01T00:00:00"
+        },
+        {
+          "accountId": "0987654321-SAV",
+          "pin": "5678",
+          "accountHolder": "Jane Smith",
+          "customerId": "0987654321",
+          "type": 1,
+          "balance": 5500.00,
+          "transactionHistory": [],
+          "withdrawalLimit": 500,
+          "dailyWithdrawn": 0,
+          "lastWithdrawalDate": "0001-01-01T00:00:00"
+        },
+        {
+          "accountId": "0987654321-EA",
+          "pin": "5678",
+          "accountHolder": "Jane Smith",
+          "customerId": "0987654321",
+          "type": 2,
+          "balance": 150.25,
+          "transactionHistory": [],
+          "withdrawalLimit": 200,
+          "dailyWithdrawn": 0,
+          "lastWithdrawalDate": "0001-01-01T00:00:00"
+        }
+      ]
+    },
+    {
+      "customerId": "1111222233",
+      "pin": "9999",
+      "name": "Bob Johnson",
+      "accounts": [
+        {
+          "accountId": "1111222233-CHK",
+          "pin": "9999",
+          "accountHolder": "Bob Johnson",
+          "customerId": "1111222233",
+          "type": 0,
+          "balance": 500.25,
+          "transactionHistory": [],
+          "withdrawalLimit": 1000,
+          "dailyWithdrawn": 0,
+          "lastWithdrawalDate": "0001-01-01T00:00:00"
+        }
+      ]
+    }
+  ],
+  "accounts": [
+    {
+      "accountId": "1234567890-CHK",
+      "pin": "1234",
+      "accountHolder": "John Doe",
+      "customerId": "1234567890",
+      "type": 0,
+      "balance": 1500.00,
+      "transactionHistory": [],
+      "withdrawalLimit": 1000,
+      "dailyWithdrawn": 0,
+      "lastWithdrawalDate": "0001-01-01T00:00:00"
+    },
+    {
+      "accountId": "1234567890-SAV",
+      "pin": "1234",
+      "accountHolder": "John Doe",
+      "customerId": "1234567890",
+      "type": 1,
+      "balance": 3200.00,
+      "transactionHistory": [],
+      "withdrawalLimit": 500,
+      "dailyWithdrawn": 0,
+      "lastWithdrawalDate": "0001-01-01T00:00:00"
+    },
+    {
+      "accountId": "0987654321-CHK",
+      "pin": "5678",
+      "accountHolder": "Jane Smith",
+      "customerId": "0987654321",
+      "type": 0,
+      "balance": 2750.50,
+      "transactionHistory": [],
+      "withdrawalLimit": 1000,
+      "dailyWithdrawn": 0,
+      "lastWithdrawalDate": "0001-01-01T00:00:00"
+    },
+    {
+      "accountId": "0987654321-SAV",
+      "pin": "5678",
+      "accountHolder": "Jane Smith",
+      "customerId": "0987654321",
+      "type": 1,
+      "balance": 5500.00,
+      "transactionHistory": [],
+      "withdrawalLimit": 500,
+      "dailyWithdrawn": 0,
+      "lastWithdrawalDate": "0001-01-01T00:00:00"
+    },
+    {
+      "accountId": "0987654321-EA",
+      "pin": "5678",
+      "accountHolder": "Jane Smith",
+      "customerId": "0987654321",
+      "type": 2,
+      "balance": 150.25,
+      "transactionHistory": [],
+      "withdrawalLimit": 200,
+      "dailyWithdrawn": 0,
+      "lastWithdrawalDate": "0001-01-01T00:00:00"
+    },
+    {
+      "accountId": "1111222233-CHK",
+      "pin": "9999",
+      "accountHolder": "Bob Johnson",
+      "customerId": "1111222233",
+      "type": 0,
+      "balance": 500.25,
+      "transactionHistory": [],
+      "withdrawalLimit": 1000,
+      "dailyWithdrawn": 0,
+      "lastWithdrawalDate": "0001-01-01T00:00:00"
+    }
+  ],
+  "transactions": [
+    {
+      "transactionId": "TXN001",
+      "accountId": "1234567890-CHK",
+      "type": 0,
+      "amount": 1000.00,
+      "balance": 1500.00,
+      "description": "Initial deposit",
+      "timestamp": "2025-12-11T01:20:42.7731205-05:00"
+    },
+    {
+      "transactionId": "TXN002",
+      "accountId": "0987654321-CHK",
+      "type": 0,
+      "amount": 2000.00,
+      "balance": 2750.50,
+      "description": "Salary deposit",
+      "timestamp": "2025-12-11T01:20:42.7798454-05:00"
+    }
+  ]
+}

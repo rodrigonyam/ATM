@@ -278,12 +278,12 @@ namespace ATMSimulator.Data
             var customer3 = new Customer("1111222233", "9999", "Bob Johnson");
 
             // Create sample accounts
-            var account1 = new Account("1234567890-CHK", "1234", "John Doe", AccountType.CHECKING, 1500.00m);
-            var account2 = new Account("1234567890-SAV", "1234", "John Doe", AccountType.SAVINGS, 3200.00m);
-            var account3 = new Account("0987654321-CHK", "5678", "Jane Smith", AccountType.CHECKING, 2750.50m);
-            var account4 = new Account("0987654321-SAV", "5678", "Jane Smith", AccountType.SAVINGS, 5500.00m);
-            var account5 = new Account("0987654321-EA", "5678", "Jane Smith", AccountType.EARLY_ACCESS, 150.25m);
-            var account6 = new Account("1111222233-CHK", "9999", "Bob Johnson", AccountType.CHECKING, 500.25m);
+            var account1 = new Account("1234567890-CHK", "1234", "John Doe", AccountType.Checking, 1500.00m);
+            var account2 = new Account("1234567890-SAV", "1234", "John Doe", AccountType.Savings, 3200.00m);
+            var account3 = new Account("0987654321-CHK", "5678", "Jane Smith", AccountType.Checking, 2750.50m);
+            var account4 = new Account("0987654321-SAV", "5678", "Jane Smith", AccountType.Savings, 5500.00m);
+            var account5 = new Account("0987654321-EA", "5678", "Jane Smith", AccountType.EarlyAccess, 150.25m);
+            var account6 = new Account("1111222233-CHK", "9999", "Bob Johnson", AccountType.Checking, 500.25m);
 
             // Add accounts to customers
             customer1.AddAccount(account1);

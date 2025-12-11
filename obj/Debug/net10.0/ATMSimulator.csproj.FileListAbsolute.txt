@@ -12,3 +12,4 @@ C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\refint\ATMSimulator.dll
 C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.pdb
 C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.genruntimeconfig.cache
 C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ref\ATMSimulator.dll
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.sourcelink.json

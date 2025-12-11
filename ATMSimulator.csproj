@@ -7,4 +7,10 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <Compile Remove="WPF-GUI\**" />
+    <EmbeddedResource Remove="WPF-GUI\**" />
+    <None Remove="WPF-GUI\**" />
+  </ItemGroup>
+
 </Project>
