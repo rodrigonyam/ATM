@@ -1,0 +1,14 @@
+C:\Users\rodog\WORKPLACE\ATM\bin\Debug\net10.0\ATMSimulator.exe
+C:\Users\rodog\WORKPLACE\ATM\bin\Debug\net10.0\ATMSimulator.deps.json
+C:\Users\rodog\WORKPLACE\ATM\bin\Debug\net10.0\ATMSimulator.runtimeconfig.json
+C:\Users\rodog\WORKPLACE\ATM\bin\Debug\net10.0\ATMSimulator.dll
+C:\Users\rodog\WORKPLACE\ATM\bin\Debug\net10.0\ATMSimulator.pdb
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.AssemblyInfoInputs.cache
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.AssemblyInfo.cs
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.csproj.CoreCompileInputs.cache
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.dll
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\refint\ATMSimulator.dll
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.pdb
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ATMSimulator.genruntimeconfig.cache
+C:\Users\rodog\WORKPLACE\ATM\obj\Debug\net10.0\ref\ATMSimulator.dll

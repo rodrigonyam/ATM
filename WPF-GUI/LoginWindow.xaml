@@ -1,0 +1,70 @@
+<Window x:Class="ATMSimulator.WPF.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="ATM Simulator - Login" Height="600" Width="500"
+        ResizeMode="NoResize" WindowStartupLocation="CenterScreen"
+        Background="#f0f0f0">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="120"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="80"/>
+        </Grid.RowDefinitions>
+        
+        <!-- Header -->
+        <Border Grid.Row="0" Background="#2c3e50" Margin="0,0,0,20">
+            <StackPanel VerticalAlignment="Center">
+                <TextBlock Text="ATM SIMULATOR" 
+                          FontSize="24" FontWeight="Bold" 
+                          Foreground="White" HorizontalAlignment="Center"/>
+                <TextBlock Text="Secure Banking System" 
+                          FontSize="12" Foreground="#ecf0f1" 
+                          HorizontalAlignment="Center" Margin="0,5,0,0"/>
+            </StackPanel>
+        </Border>
+        
+        <!-- Login Form -->
+        <StackPanel Grid.Row="1" Margin="50,20">
+            <!-- Sample Accounts Info -->
+            <GroupBox Header="Sample Customer Accounts" Margin="0,0,0,20" Padding="10">
+                <StackPanel>
+                    <TextBlock Text="Customer: 1234567890, PIN: 1234 (John Doe)" FontSize="10" Margin="0,2"/>
+                    <TextBlock Text="  - Checking: $1,500.00  - Savings: $3,200.00" FontSize="9" Foreground="Gray" Margin="10,0,0,5"/>
+                    
+                    <TextBlock Text="Customer: 0987654321, PIN: 5678 (Jane Smith)" FontSize="10" Margin="0,2"/>
+                    <TextBlock Text="  - Checking: $2,750.50  - Savings: $5,500.00" FontSize="9" Foreground="Gray" Margin="10,0,0,0"/>
+                    <TextBlock Text="  - Early Access: $150.25" FontSize="9" Foreground="Gray" Margin="10,0,0,5"/>
+                    
+                    <TextBlock Text="Customer: 1111222233, PIN: 9999 (Bob Johnson)" FontSize="10" Margin="0,2"/>
+                    <TextBlock Text="  - Checking: $500.25" FontSize="9" Foreground="Gray" Margin="10,0,0,0"/>
+                </StackPanel>
+            </GroupBox>
+            
+            <!-- Customer ID -->
+            <Label Content="Customer ID:" FontWeight="Bold" Margin="0,10,0,5"/>
+            <TextBox Name="CustomerIdTextBox" Height="35" FontSize="14" Padding="8"
+                     BorderBrush="#bdc3c7" BorderThickness="2"/>
+            
+            <!-- PIN -->
+            <Label Content="PIN:" FontWeight="Bold" Margin="0,15,0,5"/>
+            <PasswordBox Name="PinPasswordBox" Height="35" FontSize="14" Padding="8"
+                         BorderBrush="#bdc3c7" BorderThickness="2"/>
+            
+            <!-- Login Button -->
+            <Button Name="LoginButton" Content="LOGIN" Height="45" Margin="0,25,0,10"
+                    Background="#27ae60" Foreground="White" FontSize="16" FontWeight="Bold"
+                    BorderThickness="0" Click="LoginButton_Click"/>
+            
+            <!-- Status Message -->
+            <TextBlock Name="StatusMessage" Foreground="Red" HorizontalAlignment="Center" 
+                       FontWeight="Bold" Margin="0,10,0,0"/>
+        </StackPanel>
+        
+        <!-- Footer -->
+        <Border Grid.Row="2" Background="#34495e" Margin="0,20,0,0">
+            <TextBlock Text="© 2025 ATM Simulator - Secure Banking Solution" 
+                      FontSize="10" Foreground="#bdc3c7" 
+                      HorizontalAlignment="Center" VerticalAlignment="Center"/>
+        </Border>
+    </Grid>
+</Window>
