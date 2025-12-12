@@ -98,9 +98,9 @@ class Database {
 
   async createSampleData() {
     try {
-      const Customer = require('./Customer');
-      const Account = require('./Account');
-      const Transaction = require('./Transaction');
+      const Customer = require('../models/Customer');
+      const Account = require('../models/Account');
+      const Transaction = require('../models/Transaction');
 
       // Check if data already exists
       const existingCustomer = await Customer.findOne({ customerId: 'CUST001' });

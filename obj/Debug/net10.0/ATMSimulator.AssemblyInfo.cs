@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ATMSimulator")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+5c8e758cdf0d135f1a38ffe3b1fb1a4a83103342")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b161206e33f81d10e8164bafed573e29916a9fd0")]
 [assembly: System.Reflection.AssemblyProductAttribute("ATMSimulator")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ATMSimulator")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
